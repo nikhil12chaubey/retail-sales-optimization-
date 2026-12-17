@@ -1,0 +1,223 @@
+support,itemsets,length,itemset
+0.20829078464383297,frozenset({'Penne Pasta 500g'}),1,Penne Pasta 500g
+0.1974167195650374,frozenset({'Tortilla Chips 300g'}),1,Tortilla Chips 300g
+0.18654265448624183,frozenset({'Cola 2L'}),1,Cola 2L
+0.18466591228990148,frozenset({'Pasta Sauce 680g'}),1,Pasta Sauce 680g
+0.1778489222531946,frozenset({'Tomato Salsa 400g'}),1,Tomato Salsa 400g
+0.15251290260259984,frozenset({'Potato Chips 200g'}),1,Potato Chips 200g
+0.1363398007341374,frozenset({'Arabica Coffee Beans 500g'}),1,Arabica Coffee Beans 500g
+0.12060828526481385,frozenset({'Almond Milk 1L'}),1,Almond Milk 1L
+0.11492286037590042,frozenset({'Oat Cereal 750g'}),1,Oat Cereal 750g
+0.11461926972649242,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g'})",2,Pasta Sauce 680g + Penne Pasta 500g
+0.10840946098860155,frozenset({'Coffee Filters 100ct'}),1,Coffee Filters 100ct
+0.10752628819032374,frozenset({'Sparkling Water 6pk'}),1,Sparkling Water 6pk
+0.10371760549775066,frozenset({'Canned Tomatoes 400g'}),1,Canned Tomatoes 400g
+0.10225485055060304,frozenset({'Butter Cookies 200g'}),1,Butter Cookies 200g
+0.10178566500151795,"frozenset({'Tortilla Chips 300g', 'Cola 2L'})",2,Cola 2L + Tortilla Chips 300g
+0.10026771175447796,"frozenset({'Tortilla Chips 300g', 'Tomato Salsa 400g'})",2,Tomato Salsa 400g + Tortilla Chips 300g
+0.09422349791626418,"frozenset({'Cola 2L', 'Tomato Salsa 400g'})",2,Cola 2L + Tomato Salsa 400g
+0.09104959567245328,frozenset({'Bottled Water 6pk'}),1,Bottled Water 6pk
+0.08497778268429332,frozenset({'Green Tea 40 Bags'}),1,Green Tea 40 Bags
+0.08191427704026716,frozenset({'Ground Coffee 250g'}),1,Ground Coffee 250g
+0.08188667789032097,"frozenset({'Cola 2L', 'Potato Chips 200g'})",2,Cola 2L + Potato Chips 200g
+0.08152788894102062,frozenset({'Shampoo 400ml'}),1,Shampoo 400ml
+0.08152788894102062,frozenset({'Dish Soap 500ml'}),1,Dish Soap 500ml
+0.08150028979107443,frozenset({'Canned Beans 400g'}),1,Canned Beans 400g
+0.08103110424198935,frozenset({'Olive Oil 500ml'}),1,Olive Oil 500ml
+0.08012033229376535,frozenset({'Microwave Popcorn 3pk'}),1,Microwave Popcorn 3pk
+0.07484889465404465,"frozenset({'Tortilla Chips 300g', 'Potato Chips 200g'})",2,Potato Chips 200g + Tortilla Chips 300g
+0.07421411420528248,frozenset({'Tomato Soup 400g'}),1,Tomato Soup 400g
+0.07046062981260177,frozenset({'Laundry Detergent 2L'}),1,Laundry Detergent 2L
+0.0701294400132476,"frozenset({'Tomato Salsa 400g', 'Potato Chips 200g'})",2,Potato Chips 200g + Tomato Salsa 400g
+0.06863908591615378,frozenset({'Strawberry Jam 340g'}),1,Strawberry Jam 340g
+0.06717633096900616,frozenset({'Conditioner 400ml'}),1,Conditioner 400ml
+0.0660447658212127,frozenset({'Paper Towels 6pk'}),1,Paper Towels 6pk
+0.06386443297546436,frozenset({'Toothpaste 100ml'}),1,Toothpaste 100ml
+0.06303645847707891,"frozenset({'Coffee Filters 100ct', 'Arabica Coffee Beans 500g'})",2,Arabica Coffee Beans 500g + Coffee Filters 100ct
+0.061546104379985096,frozenset({'Orange Juice 1L'}),1,Orange Juice 1L
+0.06091132393122292,frozenset({'Trash Bags 40ct'}),1,Trash Bags 40ct
+0.05500510584274004,frozenset({'Body Wash 500ml'}),1,Body Wash 500ml
+0.05285237214693787,"frozenset({'Tortilla Chips 300g', 'Cola 2L', 'Tomato Salsa 400g'})",3,Cola 2L + Tomato Salsa 400g + Tortilla Chips 300g
+0.0523555874479066,frozenset({'Energy Drink 500ml'}),1,Energy Drink 500ml
+0.05136201804984406,frozenset({'Black Tea 80 Bags'}),1,Black Tea 80 Bags
+0.050396047801727704,frozenset({'Maple Syrup 250ml'}),1,Maple Syrup 250ml
+0.04970606905307316,"frozenset({'Penne Pasta 500g', 'Canned Tomatoes 400g'})",2,Canned Tomatoes 400g + Penne Pasta 500g
+0.049181685204095715,frozenset({'Peanut Butter 500g'}),1,Peanut Butter 500g
+0.047829326856732815,frozenset({'Toothbrush 2pk'}),1,Toothbrush 2pk
+0.047249744707863,"frozenset({'Microwave Popcorn 3pk', 'Potato Chips 200g'})",2,Microwave Popcorn 3pk + Potato Chips 200g
+0.047249744707863,frozenset({'Hand Soap 300ml'}),1,Hand Soap 300ml
+0.04686335660861646,"frozenset({'Arabica Coffee Beans 500g', 'Ground Coffee 250g'})",2,Arabica Coffee Beans 500g + Ground Coffee 250g
+0.04678055915877791,"frozenset({'Pasta Sauce 680g', 'Canned Tomatoes 400g'})",2,Canned Tomatoes 400g + Pasta Sauce 680g
+0.045980183810338644,frozenset({'Basmati Rice 1kg'}),1,Basmati Rice 1kg
+0.04526260591173792,frozenset({'Instant Noodles 5pk'}),1,Instant Noodles 5pk
+0.044075842464052106,"frozenset({'Penne Pasta 500g', 'Tomato Soup 400g'})",2,Penne Pasta 500g + Tomato Soup 400g
+0.04377225181464411,"frozenset({'Microwave Popcorn 3pk', 'Cola 2L'})",2,Cola 2L + Microwave Popcorn 3pk
+0.04360665691496702,"frozenset({'Sparkling Water 6pk', 'Bottled Water 6pk'})",2,Bottled Water 6pk + Sparkling Water 6pk
+0.042033505368034664,"frozenset({'Pasta Sauce 680g', 'Tomato Soup 400g'})",2,Pasta Sauce 680g + Tomato Soup 400g
+0.04181271216846521,"frozenset({'Tortilla Chips 300g', 'Cola 2L', 'Potato Chips 200g'})",3,Cola 2L + Potato Chips 200g + Tortilla Chips 300g
+0.040929539370187396,"frozenset({'Coffee Filters 100ct', 'Ground Coffee 250g'})",2,Coffee Filters 100ct + Ground Coffee 250g
+0.04070874617061795,"frozenset({'Almond Milk 1L', 'Oat Cereal 750g'})",2,Almond Milk 1L + Oat Cereal 750g
+0.04010156487180195,frozenset({'Mixed Nuts 300g'}),1,Mixed Nuts 300g
+0.03979797422239395,"frozenset({'Penne Pasta 500g', 'Olive Oil 500ml'})",2,Olive Oil 500ml + Penne Pasta 500g
+0.03916319377363177,"frozenset({'Cola 2L', 'Tomato Salsa 400g', 'Potato Chips 200g'})",3,Cola 2L + Potato Chips 200g + Tomato Salsa 400g
+0.038473215024977234,"frozenset({'Pasta Sauce 680g', 'Olive Oil 500ml'})",2,Olive Oil 500ml + Pasta Sauce 680g
+0.038362818425192506,"frozenset({'Tortilla Chips 300g', 'Microwave Popcorn 3pk'})",2,Microwave Popcorn 3pk + Tortilla Chips 300g
+0.037728037976430324,"frozenset({'Oat Cereal 750g', 'Strawberry Jam 340g'})",2,Oat Cereal 750g + Strawberry Jam 340g
+0.03728645157729142,"frozenset({'Almond Milk 1L', 'Arabica Coffee Beans 500g'})",2,Almond Milk 1L + Arabica Coffee Beans 500g
+0.03670686942842161,"frozenset({'Tortilla Chips 300g', 'Tomato Salsa 400g', 'Potato Chips 200g'})",3,Potato Chips 200g + Tomato Salsa 400g + Tortilla Chips 300g
+0.03629288217922888,"frozenset({'Tortilla Chips 300g', 'Canned Beans 400g'})",2,Canned Beans 400g + Tortilla Chips 300g
+0.03618248557944415,"frozenset({'Microwave Popcorn 3pk', 'Tomato Salsa 400g'})",2,Microwave Popcorn 3pk + Tomato Salsa 400g
+0.032373802886871084,"frozenset({'Laundry Detergent 2L', 'Dish Soap 500ml'})",2,Dish Soap 500ml + Laundry Detergent 2L
+0.032263406287086356,"frozenset({'Butter Cookies 200g', 'Green Tea 40 Bags'})",2,Butter Cookies 200g + Green Tea 40 Bags
+0.03212541053735545,"frozenset({'Canned Beans 400g', 'Tomato Salsa 400g'})",2,Canned Beans 400g + Tomato Salsa 400g
+0.03132503518891618,"frozenset({'Coffee Filters 100ct', 'Almond Milk 1L'})",2,Almond Milk 1L + Coffee Filters 100ct
+0.030911047939723456,"frozenset({'Shampoo 400ml', 'Conditioner 400ml'})",2,Conditioner 400ml + Shampoo 400ml
+0.03080065133993873,"frozenset({'Laundry Detergent 2L', 'Paper Towels 6pk'})",2,Laundry Detergent 2L + Paper Towels 6pk
+0.03046946154058455,"frozenset({'Butter Cookies 200g', 'Arabica Coffee Beans 500g'})",2,Arabica Coffee Beans 500g + Butter Cookies 200g
+0.030276267490961278,"frozenset({'Dish Soap 500ml', 'Paper Towels 6pk'})",2,Dish Soap 500ml + Paper Towels 6pk
+0.029558689592360556,"frozenset({'Canned Tomatoes 400g', 'Olive Oil 500ml'})",2,Canned Tomatoes 400g + Olive Oil 500ml
+0.029199900643060193,"frozenset({'Bottled Water 6pk', 'Orange Juice 1L'})",2,Bottled Water 6pk + Orange Juice 1L
+0.029061904893329285,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g', 'Canned Tomatoes 400g'})",3,Canned Tomatoes 400g + Pasta Sauce 680g + Penne Pasta 500g
+0.028427124444567107,"frozenset({'Sparkling Water 6pk', 'Orange Juice 1L'})",2,Orange Juice 1L + Sparkling Water 6pk
+0.028040736345320564,"frozenset({'Canned Beans 400g', 'Cola 2L'})",2,Canned Beans 400g + Cola 2L
+0.027350757596666022,"frozenset({'Laundry Detergent 2L', 'Trash Bags 40ct'})",2,Laundry Detergent 2L + Trash Bags 40ct
+0.027185162696988934,"frozenset({'Maple Syrup 250ml', 'Oat Cereal 750g'})",2,Maple Syrup 250ml + Oat Cereal 750g
+0.027185162696988934,"frozenset({'Toothbrush 2pk', 'Toothpaste 100ml'})",2,Toothbrush 2pk + Toothpaste 100ml
+0.027047166947258023,"frozenset({'Dish Soap 500ml', 'Trash Bags 40ct'})",2,Dish Soap 500ml + Trash Bags 40ct
+0.026991968647365663,"frozenset({'Black Tea 80 Bags', 'Green Tea 40 Bags'})",2,Black Tea 80 Bags + Green Tea 40 Bags
+0.026771175447796208,"frozenset({'Butter Cookies 200g', 'Coffee Filters 100ct'})",2,Butter Cookies 200g + Coffee Filters 100ct
+0.026550382248226756,"frozenset({'Peanut Butter 500g', 'Oat Cereal 750g'})",2,Oat Cereal 750g + Peanut Butter 500g
+0.026522783098280572,"frozenset({'Microwave Popcorn 3pk', 'Cola 2L', 'Potato Chips 200g'})",3,Cola 2L + Microwave Popcorn 3pk + Potato Chips 200g
+0.026522783098280572,"frozenset({'Tortilla Chips 300g', 'Penne Pasta 500g'})",2,Penne Pasta 500g + Tortilla Chips 300g
+0.02580520519967985,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g', 'Tomato Soup 400g'})",3,Pasta Sauce 680g + Penne Pasta 500g + Tomato Soup 400g
+0.025694808599895123,"frozenset({'Trash Bags 40ct', 'Paper Towels 6pk'})",2,Paper Towels 6pk + Trash Bags 40ct
+0.02561201115005658,"frozenset({'Almond Milk 1L', 'Strawberry Jam 340g'})",2,Almond Milk 1L + Strawberry Jam 340g
+0.025087627301079128,"frozenset({'Energy Drink 500ml', 'Bottled Water 6pk'})",2,Bottled Water 6pk + Energy Drink 500ml
+0.0249772307012944,"frozenset({'Penne Pasta 500g', 'Instant Noodles 5pk'})",2,Instant Noodles 5pk + Penne Pasta 500g
+0.024618441751994038,"frozenset({'Penne Pasta 500g', 'Cola 2L'})",2,Cola 2L + Penne Pasta 500g
+0.02431485110258604,"frozenset({'Energy Drink 500ml', 'Sparkling Water 6pk'})",2,Energy Drink 500ml + Sparkling Water 6pk
+0.024232053652747495,"frozenset({'Pasta Sauce 680g', 'Instant Noodles 5pk'})",2,Instant Noodles 5pk + Pasta Sauce 680g
+0.024094057903016587,"frozenset({'Shampoo 400ml', 'Body Wash 500ml'})",2,Body Wash 500ml + Shampoo 400ml
+0.023818066403554772,"frozenset({'Almond Milk 1L', 'Ground Coffee 250g'})",2,Almond Milk 1L + Ground Coffee 250g
+0.023735268953716224,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g', 'Olive Oil 500ml'})",3,Olive Oil 500ml + Pasta Sauce 680g + Penne Pasta 500g
+0.023735268953716224,"frozenset({'Conditioner 400ml', 'Body Wash 500ml'})",2,Body Wash 500ml + Conditioner 400ml
+0.02312808765490023,"frozenset({'Tortilla Chips 300g', 'Microwave Popcorn 3pk', 'Potato Chips 200g'})",3,Microwave Popcorn 3pk + Potato Chips 200g + Tortilla Chips 300g
+0.023100488504954046,"frozenset({'Coffee Filters 100ct', 'Arabica Coffee Beans 500g', 'Ground Coffee 250g'})",3,Arabica Coffee Beans 500g + Coffee Filters 100ct + Ground Coffee 250g
+0.022686501255761323,"frozenset({'Penne Pasta 500g', 'Tomato Salsa 400g'})",2,Penne Pasta 500g + Tomato Salsa 400g
+0.022520906356084232,"frozenset({'Microwave Popcorn 3pk', 'Tomato Salsa 400g', 'Potato Chips 200g'})",3,Microwave Popcorn 3pk + Potato Chips 200g + Tomato Salsa 400g
+0.021858526757375873,"frozenset({'Tortilla Chips 300g', 'Pasta Sauce 680g'})",2,Pasta Sauce 680g + Tortilla Chips 300g
+0.02177572930753733,"frozenset({'Tortilla Chips 300g', 'Microwave Popcorn 3pk', 'Cola 2L'})",3,Cola 2L + Microwave Popcorn 3pk + Tortilla Chips 300g
+0.02147213865812933,"frozenset({'Butter Cookies 200g', 'Black Tea 80 Bags'})",2,Black Tea 80 Bags + Butter Cookies 200g
+0.021085750558882788,"frozenset({'Tortilla Chips 300g', 'Canned Beans 400g', 'Tomato Salsa 400g'})",3,Canned Beans 400g + Tomato Salsa 400g + Tortilla Chips 300g
+0.020588965859851517,"frozenset({'Microwave Popcorn 3pk', 'Cola 2L', 'Tomato Salsa 400g'})",3,Cola 2L + Microwave Popcorn 3pk + Tomato Salsa 400g
+0.02017497861065879,"frozenset({'Hand Soap 300ml', 'Conditioner 400ml'})",2,Conditioner 400ml + Hand Soap 300ml
+0.02014737946071261,"frozenset({'Mixed Nuts 300g', 'Green Tea 40 Bags'})",2,Green Tea 40 Bags + Mixed Nuts 300g
+0.020092181160820247,"frozenset({'Pasta Sauce 680g', 'Cola 2L'})",2,Cola 2L + Pasta Sauce 680g
+0.019705793061573704,"frozenset({'Shampoo 400ml', 'Hand Soap 300ml'})",2,Hand Soap 300ml + Shampoo 400ml
+0.019595396461788976,"frozenset({'Butter Cookies 200g', 'Ground Coffee 250g'})",2,Butter Cookies 200g + Ground Coffee 250g
+0.019291805812380977,"frozenset({'Penne Pasta 500g', 'Potato Chips 200g'})",2,Penne Pasta 500g + Potato Chips 200g
+0.018905417713134434,"frozenset({'Pasta Sauce 680g', 'Tomato Salsa 400g'})",2,Pasta Sauce 680g + Tomato Salsa 400g
+0.01885021941324207,"frozenset({'Almond Milk 1L', 'Maple Syrup 250ml'})",2,Almond Milk 1L + Maple Syrup 250ml
+0.018436232164049347,"frozenset({'Tortilla Chips 300g', 'Microwave Popcorn 3pk', 'Tomato Salsa 400g'})",3,Microwave Popcorn 3pk + Tomato Salsa 400g + Tortilla Chips 300g
+0.018381033864156984,"frozenset({'Tortilla Chips 300g', 'Canned Beans 400g', 'Cola 2L'})",3,Canned Beans 400g + Cola 2L + Tortilla Chips 300g
+0.01802224491485662,"frozenset({'Penne Pasta 500g', 'Arabica Coffee Beans 500g'})",2,Arabica Coffee Beans 500g + Penne Pasta 500g
+0.01796704661496426,"frozenset({'Coffee Filters 100ct', 'Almond Milk 1L', 'Arabica Coffee Beans 500g'})",3,Almond Milk 1L + Arabica Coffee Beans 500g + Coffee Filters 100ct
+0.017884249165125713,"frozenset({'Maple Syrup 250ml', 'Strawberry Jam 340g'})",2,Maple Syrup 250ml + Strawberry Jam 340g
+0.01777385256534099,"frozenset({'Butter Cookies 200g', 'Almond Milk 1L'})",2,Almond Milk 1L + Butter Cookies 200g
+0.017553059365771534,"frozenset({'Peanut Butter 500g', 'Almond Milk 1L'})",2,Almond Milk 1L + Peanut Butter 500g
+0.017111472966632627,"frozenset({'Butter Cookies 200g', 'Mixed Nuts 300g'})",2,Butter Cookies 200g + Mixed Nuts 300g
+0.016780283167278448,"frozenset({'Penne Pasta 500g', 'Oat Cereal 750g'})",2,Oat Cereal 750g + Penne Pasta 500g
+0.016780283167278448,"frozenset({'Tortilla Chips 300g', 'Arabica Coffee Beans 500g'})",2,Arabica Coffee Beans 500g + Tortilla Chips 300g
+0.016725084867386084,"frozenset({'Pasta Sauce 680g', 'Potato Chips 200g'})",2,Pasta Sauce 680g + Potato Chips 200g
+0.01664228741754754,"frozenset({'Hand Soap 300ml', 'Body Wash 500ml'})",2,Body Wash 500ml + Hand Soap 300ml
+0.016559489967708993,"frozenset({'Peanut Butter 500g', 'Strawberry Jam 340g'})",2,Peanut Butter 500g + Strawberry Jam 340g
+0.01647669251787045,"frozenset({'Pasta Sauce 680g', 'Arabica Coffee Beans 500g'})",2,Arabica Coffee Beans 500g + Pasta Sauce 680g
+0.016393895068031905,"frozenset({'Canned Beans 400g', 'Canned Tomatoes 400g'})",2,Canned Beans 400g + Canned Tomatoes 400g
+0.01597990781883918,"frozenset({'Basmati Rice 1kg', 'Canned Tomatoes 400g'})",2,Basmati Rice 1kg + Canned Tomatoes 400g
+0.015952308668893,"frozenset({'Canned Beans 400g', 'Cola 2L', 'Tomato Salsa 400g'})",3,Canned Beans 400g + Cola 2L + Tomato Salsa 400g
+0.015952308668893,"frozenset({'Penne Pasta 500g', 'Almond Milk 1L'})",2,Almond Milk 1L + Penne Pasta 500g
+0.01584191206910827,"frozenset({'Canned Beans 400g', 'Basmati Rice 1kg'})",2,Basmati Rice 1kg + Canned Beans 400g
+0.015593519719592637,"frozenset({'Energy Drink 500ml', 'Orange Juice 1L'})",2,Energy Drink 500ml + Orange Juice 1L
+0.01548312311980791,"frozenset({'Tomato Soup 400g', 'Canned Tomatoes 400g'})",2,Canned Tomatoes 400g + Tomato Soup 400g
+0.015179532470399913,"frozenset({'Penne Pasta 500g', 'Sparkling Water 6pk'})",2,Penne Pasta 500g + Sparkling Water 6pk
+0.015124334170507549,"frozenset({'Arabica Coffee Beans 500g', 'Tomato Salsa 400g'})",2,Arabica Coffee Beans 500g + Tomato Salsa 400g
+0.015041536720669003,"frozenset({'Butter Cookies 200g', 'Coffee Filters 100ct', 'Arabica Coffee Beans 500g'})",3,Arabica Coffee Beans 500g + Butter Cookies 200g + Coffee Filters 100ct
+0.014875941820991914,"frozenset({'Cola 2L', 'Arabica Coffee Beans 500g'})",2,Arabica Coffee Beans 500g + Cola 2L
+0.014461954571799189,"frozenset({'Almond Milk 1L', 'Oat Cereal 750g', 'Strawberry Jam 340g'})",3,Almond Milk 1L + Oat Cereal 750g + Strawberry Jam 340g
+0.014461954571799189,"frozenset({'Penne Pasta 500g', 'Coffee Filters 100ct'})",2,Coffee Filters 100ct + Penne Pasta 500g
+0.014406756271906825,"frozenset({'Penne Pasta 500g', 'Canned Tomatoes 400g', 'Olive Oil 500ml'})",3,Canned Tomatoes 400g + Olive Oil 500ml + Penne Pasta 500g
+0.01413076477244501,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g', 'Instant Noodles 5pk'})",3,Instant Noodles 5pk + Pasta Sauce 680g + Penne Pasta 500g
+0.01413076477244501,"frozenset({'Black Tea 80 Bags', 'Mixed Nuts 300g'})",2,Black Tea 80 Bags + Mixed Nuts 300g
+0.014047967322606464,"frozenset({'Laundry Detergent 2L', 'Paper Towels 6pk', 'Dish Soap 500ml'})",3,Dish Soap 500ml + Laundry Detergent 2L + Paper Towels 6pk
+0.013965169872767918,"frozenset({'Tortilla Chips 300g', 'Oat Cereal 750g'})",2,Oat Cereal 750g + Tortilla Chips 300g
+0.013909971572875556,"frozenset({'Almond Milk 1L', 'Arabica Coffee Beans 500g', 'Ground Coffee 250g'})",3,Almond Milk 1L + Arabica Coffee Beans 500g + Ground Coffee 250g
+0.013882372422929374,"frozenset({'Tortilla Chips 300g', 'Almond Milk 1L'})",2,Almond Milk 1L + Tortilla Chips 300g
+0.013716777523252285,"frozenset({'Sparkling Water 6pk', 'Bottled Water 6pk', 'Orange Juice 1L'})",3,Bottled Water 6pk + Orange Juice 1L + Sparkling Water 6pk
+0.013689178373306103,"frozenset({'Pasta Sauce 680g', 'Oat Cereal 750g'})",2,Oat Cereal 750g + Pasta Sauce 680g
+0.013633980073413739,"frozenset({'Tortilla Chips 300g', 'Coffee Filters 100ct'})",2,Coffee Filters 100ct + Tortilla Chips 300g
+0.013606380923467557,"frozenset({'Pasta Sauce 680g', 'Sparkling Water 6pk'})",2,Pasta Sauce 680g + Sparkling Water 6pk
+0.01333038942400574,"frozenset({'Pasta Sauce 680g', 'Canned Tomatoes 400g', 'Olive Oil 500ml'})",3,Canned Tomatoes 400g + Olive Oil 500ml + Pasta Sauce 680g
+0.01333038942400574,"frozenset({'Pasta Sauce 680g', 'Almond Milk 1L'})",2,Almond Milk 1L + Pasta Sauce 680g
+0.013275191124113378,"frozenset({'Butter Cookies 200g', 'Penne Pasta 500g'})",2,Butter Cookies 200g + Penne Pasta 500g
+0.013192393674274832,"frozenset({'Tortilla Chips 300g', 'Penne Pasta 500g', 'Cola 2L'})",3,Cola 2L + Penne Pasta 500g + Tortilla Chips 300g
+0.013192393674274832,"frozenset({'Tortilla Chips 300g', 'Sparkling Water 6pk'})",2,Sparkling Water 6pk + Tortilla Chips 300g
+0.013054397924543925,"frozenset({'Almond Milk 1L', 'Cola 2L'})",2,Almond Milk 1L + Cola 2L
+0.012944001324759197,"frozenset({'Arabica Coffee Beans 500g', 'Potato Chips 200g'})",2,Arabica Coffee Beans 500g + Potato Chips 200g
+0.012861203874920653,"frozenset({'Cola 2L', 'Oat Cereal 750g'})",2,Cola 2L + Oat Cereal 750g
+0.01280600557502829,"frozenset({'Tortilla Chips 300g', 'Penne Pasta 500g', 'Tomato Salsa 400g'})",3,Penne Pasta 500g + Tomato Salsa 400g + Tortilla Chips 300g
+0.01250241492562029,"frozenset({'Almond Milk 1L', 'Tomato Salsa 400g'})",2,Almond Milk 1L + Tomato Salsa 400g
+0.012392018325835565,"frozenset({'Sparkling Water 6pk', 'Cola 2L'})",2,Cola 2L + Sparkling Water 6pk
+0.012364419175889383,"frozenset({'Tortilla Chips 300g', 'Penne Pasta 500g', 'Pasta Sauce 680g'})",3,Pasta Sauce 680g + Penne Pasta 500g + Tortilla Chips 300g
+0.012309220875997019,"frozenset({'Laundry Detergent 2L', 'Dish Soap 500ml', 'Trash Bags 40ct'})",3,Dish Soap 500ml + Laundry Detergent 2L + Trash Bags 40ct
+0.012309220875997019,"frozenset({'Tomato Soup 400g', 'Olive Oil 500ml'})",2,Olive Oil 500ml + Tomato Soup 400g
+0.012281621726050837,"frozenset({'Penne Pasta 500g', 'Cola 2L', 'Tomato Salsa 400g'})",3,Cola 2L + Penne Pasta 500g + Tomato Salsa 400g
+0.012281621726050837,"frozenset({'Tomato Salsa 400g', 'Oat Cereal 750g'})",2,Oat Cereal 750g + Tomato Salsa 400g
+0.012198824276212293,"frozenset({'Laundry Detergent 2L', 'Trash Bags 40ct', 'Paper Towels 6pk'})",3,Laundry Detergent 2L + Paper Towels 6pk + Trash Bags 40ct
+0.01214362597631993,"frozenset({'Coffee Filters 100ct', 'Almond Milk 1L', 'Ground Coffee 250g'})",3,Almond Milk 1L + Coffee Filters 100ct + Ground Coffee 250g
+0.012060828526481384,"frozenset({'Coffee Filters 100ct', 'Tomato Salsa 400g'})",2,Coffee Filters 100ct + Tomato Salsa 400g
+0.012060828526481384,"frozenset({'Butter Cookies 200g', 'Tortilla Chips 300g'})",2,Butter Cookies 200g + Tortilla Chips 300g
+0.01197803107664284,"frozenset({'Butter Cookies 200g', 'Tomato Salsa 400g'})",2,Butter Cookies 200g + Tomato Salsa 400g
+0.011922832776750476,"frozenset({'Peanut Butter 500g', 'Maple Syrup 250ml'})",2,Maple Syrup 250ml + Peanut Butter 500g
+0.011867634476858112,"frozenset({'Energy Drink 500ml', 'Sparkling Water 6pk', 'Bottled Water 6pk'})",3,Bottled Water 6pk + Energy Drink 500ml + Sparkling Water 6pk
+0.011867634476858112,"frozenset({'Penne Pasta 500g', 'Bottled Water 6pk'})",2,Bottled Water 6pk + Penne Pasta 500g
+0.01184003532691193,"frozenset({'Pasta Sauce 680g', 'Coffee Filters 100ct'})",2,Coffee Filters 100ct + Pasta Sauce 680g
+0.01181243617696575,"frozenset({'Sparkling Water 6pk', 'Tomato Salsa 400g'})",2,Sparkling Water 6pk + Tomato Salsa 400g
+0.011784837027019568,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g', 'Cola 2L'})",3,Cola 2L + Pasta Sauce 680g + Penne Pasta 500g
+0.011784837027019568,"frozenset({'Dish Soap 500ml', 'Trash Bags 40ct', 'Paper Towels 6pk'})",3,Dish Soap 500ml + Paper Towels 6pk + Trash Bags 40ct
+0.011757237877073386,"frozenset({'Penne Pasta 500g', 'Green Tea 40 Bags'})",2,Green Tea 40 Bags + Penne Pasta 500g
+0.01167444042723484,"frozenset({'Oat Cereal 750g', 'Potato Chips 200g'})",2,Oat Cereal 750g + Potato Chips 200g
+0.011646841277288659,"frozenset({'Shampoo 400ml', 'Penne Pasta 500g'})",2,Penne Pasta 500g + Shampoo 400ml
+0.011591642977396297,"frozenset({'Cola 2L', 'Canned Tomatoes 400g'})",2,Canned Tomatoes 400g + Cola 2L
+0.01148124637761157,"frozenset({'Tortilla Chips 300g', 'Canned Tomatoes 400g'})",2,Canned Tomatoes 400g + Tortilla Chips 300g
+0.01148124637761157,"frozenset({'Tomato Soup 400g', 'Instant Noodles 5pk'})",2,Instant Noodles 5pk + Tomato Soup 400g
+0.011453647227665387,"frozenset({'Coffee Filters 100ct', 'Cola 2L'})",2,Coffee Filters 100ct + Cola 2L
+0.011343250627880662,"frozenset({'Tortilla Chips 300g', 'Bottled Water 6pk'})",2,Bottled Water 6pk + Tortilla Chips 300g
+0.01131565147793448,"frozenset({'Butter Cookies 200g', 'Pasta Sauce 680g'})",2,Butter Cookies 200g + Pasta Sauce 680g
+0.011260453178042116,"frozenset({'Butter Cookies 200g', 'Black Tea 80 Bags', 'Green Tea 40 Bags'})",3,Black Tea 80 Bags + Butter Cookies 200g + Green Tea 40 Bags
+0.011232854028095934,"frozenset({'Canned Beans 400g', 'Olive Oil 500ml'})",2,Canned Beans 400g + Olive Oil 500ml
+0.011232854028095934,"frozenset({'Butter Cookies 200g', 'Cola 2L'})",2,Butter Cookies 200g + Cola 2L
+0.01115005657825739,"frozenset({'Penne Pasta 500g', 'Ground Coffee 250g'})",2,Ground Coffee 250g + Penne Pasta 500g
+0.011039659978472663,"frozenset({'Penne Pasta 500g', 'Canned Beans 400g'})",2,Canned Beans 400g + Penne Pasta 500g
+0.01101206082852648,"frozenset({'Butter Cookies 200g', 'Arabica Coffee Beans 500g', 'Ground Coffee 250g'})",3,Arabica Coffee Beans 500g + Butter Cookies 200g + Ground Coffee 250g
+0.0109844616785803,"frozenset({'Sparkling Water 6pk', 'Potato Chips 200g'})",2,Potato Chips 200g + Sparkling Water 6pk
+0.010929263378687937,"frozenset({'Almond Milk 1L', 'Maple Syrup 250ml', 'Oat Cereal 750g'})",3,Almond Milk 1L + Maple Syrup 250ml + Oat Cereal 750g
+0.010901664228741755,"frozenset({'Tortilla Chips 300g', 'Green Tea 40 Bags'})",2,Green Tea 40 Bags + Tortilla Chips 300g
+0.010846465928849391,"frozenset({'Tomato Salsa 400g', 'Canned Tomatoes 400g'})",2,Canned Tomatoes 400g + Tomato Salsa 400g
+0.01081886677890321,"frozenset({'Tortilla Chips 300g', 'Cola 2L', 'Pasta Sauce 680g'})",3,Cola 2L + Pasta Sauce 680g + Tortilla Chips 300g
+0.010736069329064665,"frozenset({'Shampoo 400ml', 'Conditioner 400ml', 'Body Wash 500ml'})",3,Body Wash 500ml + Conditioner 400ml + Shampoo 400ml
+0.010708470179118483,"frozenset({'Pasta Sauce 680g', 'Penne Pasta 500g', 'Tomato Salsa 400g'})",3,Pasta Sauce 680g + Penne Pasta 500g + Tomato Salsa 400g
+0.010680871029172301,"frozenset({'Penne Pasta 500g', 'Dish Soap 500ml'})",2,Dish Soap 500ml + Penne Pasta 500g
+0.01065327187922612,"frozenset({'Tortilla Chips 300g', 'Pasta Sauce 680g', 'Tomato Salsa 400g'})",3,Pasta Sauce 680g + Tomato Salsa 400g + Tortilla Chips 300g
+0.010570474429387576,"frozenset({'Almond Milk 1L', 'Potato Chips 200g'})",2,Almond Milk 1L + Potato Chips 200g
+0.010542875279441394,"frozenset({'Coffee Filters 100ct', 'Potato Chips 200g'})",2,Coffee Filters 100ct + Potato Chips 200g
+0.010460077829602848,"frozenset({'Pasta Sauce 680g', 'Green Tea 40 Bags'})",2,Green Tea 40 Bags + Pasta Sauce 680g
+0.010432478679656666,"frozenset({'Basmati Rice 1kg', 'Olive Oil 500ml'})",2,Basmati Rice 1kg + Olive Oil 500ml
+0.010377280379764302,"frozenset({'Tortilla Chips 300g', 'Shampoo 400ml'})",2,Shampoo 400ml + Tortilla Chips 300g
+0.010294482929925759,"frozenset({'Pasta Sauce 680g', 'Bottled Water 6pk'})",2,Bottled Water 6pk + Pasta Sauce 680g
+0.010266883779979577,"frozenset({'Shampoo 400ml', 'Pasta Sauce 680g'})",2,Pasta Sauce 680g + Shampoo 400ml
+0.010266883779979577,"frozenset({'Tortilla Chips 300g', 'Dish Soap 500ml'})",2,Dish Soap 500ml + Tortilla Chips 300g
+0.010211685480087213,"frozenset({'Arabica Coffee Beans 500g', 'Oat Cereal 750g'})",2,Arabica Coffee Beans 500g + Oat Cereal 750g
+0.01015648718019485,"frozenset({'Maple Syrup 250ml', 'Oat Cereal 750g', 'Strawberry Jam 340g'})",3,Maple Syrup 250ml + Oat Cereal 750g + Strawberry Jam 340g
+0.010101288880302487,"frozenset({'Cola 2L', 'Bottled Water 6pk'})",2,Bottled Water 6pk + Cola 2L
+0.010046090580410123,"frozenset({'Tomato Salsa 400g', 'Green Tea 40 Bags'})",2,Green Tea 40 Bags + Tomato Salsa 400g
+0.010018491430463941,"frozenset({'Butter Cookies 200g', 'Potato Chips 200g'})",2,Butter Cookies 200g + Potato Chips 200g

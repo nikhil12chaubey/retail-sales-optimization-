@@ -1,0 +1,25 @@
+{
+  "revenue": 1967972.56,
+  "gross_margin": 1063878.96,
+  "margin_pct": 0.5405964400235336,
+  "units": 423000,
+  "transactions": 90000,
+  "customers": 19800,
+  "products": 45,
+  "stores": 8,
+  "avg_basket_value": 21.86636177777778,
+  "avg_basket_items": 3.0983555555555555,
+  "multi_item_rate": 0.8027666666666666,
+  "date_start": "2024-11-04",
+  "date_end": "2026-11-01",
+  "abc_counts": {
+    "A": 18,
+    "C": 15,
+    "B": 12
+  },
+  "demand_pattern_counts": {
+    "Smooth": 300,
+    "Lumpy": 48,
+    "Erratic": 12
+  }
+}

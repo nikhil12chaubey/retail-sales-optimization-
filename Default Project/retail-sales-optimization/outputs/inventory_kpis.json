@@ -1,0 +1,36 @@
+{
+  "simulation_start": "2025-11-03",
+  "simulation_end": "2026-11-01",
+  "current_inventory_value": 13556.141451817413,
+  "optimized_inventory_value": 31634.202711177553,
+  "inventory_value_change_pct": 1.3335698305904364,
+  "current_fill_rate": 0.9267388925628031,
+  "optimized_fill_rate": 0.9650544068170822,
+  "fill_rate_gain_pp": 3.831551425427915,
+  "current_total_cost": 246770.46986080083,
+  "optimized_total_cost": 112921.3804034973,
+  "total_cost_saving": 133849.08945730352,
+  "total_cost_saving_pct": 0.5424031875969827,
+  "lost_units_current": 15569.23076923077,
+  "lost_units_optimized": 7426.532626454153,
+  "stockout_days_current": 5213,
+  "stockout_days_optimized": 2412,
+  "order_now_count": 117,
+  "overstock_count": 41,
+  "watch_count": 0,
+  "healthy_count": 202,
+  "recommended_order_value": 28470.6,
+  "excess_inventory_value": 369.83261419390027,
+  "recommended_order_units": 11524,
+  "avg_days_of_supply": 11.234059674807144,
+  "abc_inventory_value": {
+    "A": 15029.199999999999,
+    "B": 4342.6,
+    "C": 1952.8
+  },
+  "action_counts": {
+    "Healthy": 202,
+    "Order now": 117,
+    "Overstock": 41
+  }
+}

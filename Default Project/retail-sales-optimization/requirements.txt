@@ -1,0 +1,20 @@
+# Core data stack
+numpy>=2.0
+pandas>=2.2
+pyarrow>=14.0
+scipy>=1.13
+scikit-learn>=1.5
+
+# Mining, plotting and dashboard
+mlxtend>=0.23
+matplotlib>=3.8
+plotly>=5.22
+kaleido>=0.2.1
+streamlit>=1.39
+
+# Notebook and reporting
+jupyter>=1.1
+nbformat>=5.10
+nbconvert>=7.16
+ipykernel>=6.29
+python-docx>=1.1

@@ -1,0 +1,18 @@
+{
+  "model": "HistGradientBoostingRegressor (Poisson)",
+  "test_weeks": 12,
+  "horizon_weeks": 8,
+  "train_rows": 30240,
+  "test_rows": 4320,
+  "model_wape": 0.3280556861561293,
+  "naive_wape": 0.46058922635581256,
+  "moving_average_wape": 0.36219889804653704,
+  "model_mae": 3.335384686886461,
+  "model_rmse": 4.445000917471241,
+  "model_bias": 0.031963529261920524,
+  "wape_improvement_vs_naive": 0.28774780784233756,
+  "forecast_units_next_8_weeks": 51574.264029859354,
+  "forecast_revenue_next_8_weeks": 243067.3869412522,
+  "forecast_start": "2026-11-02",
+  "forecast_end": "2026-12-21"
+}

@@ -1,0 +1,46 @@
+product_id,product_name,category,unit_cost,unit_price,lead_time_days,shelf_life_days,ordering_cost,holding_rate,pack_size,moq
+P001,Arabica Coffee Beans 500g,Coffee & Tea,8.2,13.99,7,365,45,0.22,6,12
+P002,Ground Coffee 250g,Coffee & Tea,4.1,7.49,5,240,40,0.22,6,12
+P003,Decaf Coffee 250g,Coffee & Tea,4.3,7.99,5,240,40,0.22,6,12
+P004,Green Tea 40 Bags,Coffee & Tea,2.2,4.49,6,540,35,0.2,8,16
+P005,Black Tea 80 Bags,Coffee & Tea,2.8,5.49,6,540,35,0.2,8,16
+P006,Coffee Filters 100ct,Coffee & Tea,1.1,2.99,4,730,30,0.18,12,24
+P007,Oat Cereal 750g,Breakfast,2.5,4.99,5,270,35,0.2,6,12
+P008,Honey Granola 400g,Breakfast,2.9,5.99,5,210,35,0.2,6,12
+P009,Pancake Mix 500g,Breakfast,1.8,3.99,6,300,30,0.18,8,16
+P010,Maple Syrup 250ml,Breakfast,3.2,6.49,7,540,35,0.18,6,12
+P011,Peanut Butter 500g,Breakfast,2.4,4.99,6,365,30,0.18,6,12
+P012,Strawberry Jam 340g,Breakfast,1.9,3.99,6,365,30,0.18,6,12
+P013,Potato Chips 200g,Snacks,1.3,3.49,4,180,30,0.25,12,24
+P014,Tortilla Chips 300g,Snacks,1.6,3.99,4,180,30,0.25,12,24
+P015,Tomato Salsa 400g,Snacks,1.5,3.79,5,120,30,0.22,8,16
+P016,Chocolate Bar 100g,Snacks,0.85,2.29,4,240,30,0.25,24,48
+P017,Butter Cookies 200g,Snacks,1.2,2.99,5,180,30,0.22,12,24
+P018,Pretzels 250g,Snacks,1.1,2.79,4,180,30,0.25,12,24
+P019,Mixed Nuts 300g,Snacks,3.4,6.99,6,210,35,0.22,8,16
+P020,Microwave Popcorn 3pk,Snacks,1.1,2.99,4,270,30,0.22,12,24
+P021,Cola 2L,Beverages,1.2,2.99,3,180,25,0.2,12,24
+P022,Sparkling Water 6pk,Beverages,2.1,4.99,4,270,30,0.2,6,12
+P023,Orange Juice 1L,Beverages,1.7,3.99,3,21,30,0.28,6,12
+P024,Almond Milk 1L,Beverages,1.9,4.29,4,30,30,0.28,6,12
+P025,Energy Drink 500ml,Beverages,1.2,2.99,3,270,25,0.2,12,24
+P026,Bottled Water 6pk,Beverages,1.3,3.49,3,365,25,0.2,8,16
+P027,Iced Tea 1.5L,Beverages,1.4,3.29,3,120,25,0.22,6,12
+P028,Penne Pasta 500g,Pantry,0.9,2.29,5,540,25,0.18,12,24
+P029,Pasta Sauce 680g,Pantry,1.4,3.49,5,365,25,0.18,12,24
+P030,Basmati Rice 1kg,Pantry,2.6,5.49,7,540,30,0.18,6,12
+P031,Canned Beans 400g,Pantry,0.7,1.79,6,730,25,0.18,12,24
+P032,Olive Oil 500ml,Pantry,4.5,8.99,8,540,35,0.18,6,12
+P033,Canned Tomatoes 400g,Pantry,0.8,1.99,6,730,25,0.18,12,24
+P034,Tomato Soup 400g,Pantry,1.0,2.49,6,540,25,0.18,12,24
+P035,Instant Noodles 5pk,Pantry,1.3,3.29,5,300,25,0.18,8,16
+P036,Shampoo 400ml,Personal Care,2.8,6.49,7,730,40,0.2,6,12
+P037,Conditioner 400ml,Personal Care,2.9,6.79,7,730,40,0.2,6,12
+P038,Body Wash 500ml,Personal Care,3.1,7.49,7,730,40,0.2,6,12
+P039,Toothpaste 100ml,Personal Care,1.4,3.49,6,540,30,0.18,12,24
+P040,Toothbrush 2pk,Personal Care,1.2,3.29,6,730,30,0.18,12,24
+P041,Hand Soap 300ml,Personal Care,1.6,3.99,6,730,30,0.18,12,24
+P042,Dish Soap 500ml,Household,1.5,3.79,7,730,35,0.18,8,16
+P043,Laundry Detergent 2L,Household,5.2,10.99,8,730,45,0.18,4,8
+P044,Paper Towels 6pk,Household,3.8,7.99,7,730,40,0.2,6,12
+P045,Trash Bags 40ct,Household,3.0,6.49,7,730,35,0.2,8,16

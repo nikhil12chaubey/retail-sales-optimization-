@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-17T20:39:27",
+  "dataset": {
+    "revenue": 1967972.56,
+    "gross_margin": 1063878.96,
+    "margin_pct": 0.5405964400235336,
+    "units": 423000,
+    "transactions": 90000,
+    "customers": 19800,
+    "products": 45,
+    "stores": 8,
+    "avg_basket_value": 21.86636177777778,
+    "avg_basket_items": 3.0983555555555555,
+    "multi_item_rate": 0.8027666666666666,
+    "date_start": "2024-11-04",
+    "date_end": "2026-11-01",
+    "abc_counts": {
+      "A": 18,
+      "C": 15,
+      "B": 12
+    },
+    "demand_pattern_counts": {
+      "Smooth": 300,
+      "Lumpy": 48,
+      "Erratic": 12
+    }
+  },
+  "patterns": {
+    "baskets_analyzed": 36233,
+    "products": 45,
+    "frequent_itemsets": 222,
+    "rules": 235,
+    "min_support": 0.01,
+    "min_confidence": 0.25,
+    "min_lift": 1.2,
+    "top_rule": "Toothbrush 2pk \u2192 Toothpaste 100ml",
+    "top_lift": 8.899766393477371,
+    "top_rule_confidence": 0.5683785343335257,
+    "top_rule_support": 0.027185162696988934
+  },
+  "forecast": {
+    "model": "HistGradientBoostingRegressor (Poisson)",
+    "test_weeks": 12,
+    "horizon_weeks": 8,
+    "train_rows": 30240,
+    "test_rows": 4320,
+    "model_wape": 0.3280556861561293,
+    "naive_wape": 0.46058922635581256,
+    "moving_average_wape": 0.36219889804653704,
+    "model_mae": 3.335384686886461,
+    "model_rmse": 4.445000917471241,
+    "model_bias": 0.031963529261920524,
+    "wape_improvement_vs_naive": 0.28774780784233756,
+    "forecast_units_next_8_weeks": 51574.264029859354,
+    "forecast_revenue_next_8_weeks": 243067.3869412522,
+    "forecast_start": "2026-11-02",
+    "forecast_end": "2026-12-21"
+  },
+  "inventory": {
+    "simulation_start": "2025-11-03",
+    "simulation_end": "2026-11-01",
+    "current_inventory_value": 13556.141451817413,
+    "optimized_inventory_value": 31634.202711177553,
+    "inventory_value_change_pct": 1.3335698305904364,
+    "current_fill_rate": 0.9267388925628031,
+    "optimized_fill_rate": 0.9650544068170822,
+    "fill_rate_gain_pp": 3.831551425427915,
+    "current_total_cost": 246770.46986080083,
+    "optimized_total_cost": 112921.3804034973,
+    "total_cost_saving": 133849.08945730352,
+    "total_cost_saving_pct": 0.5424031875969827,
+    "lost_units_current": 15569.23076923077,
+    "lost_units_optimized": 7426.532626454153,
+    "stockout_days_current": 5213,
+    "stockout_days_optimized": 2412,
+    "order_now_count": 117,
+    "overstock_count": 41,
+    "watch_count": 0,
+    "healthy_count": 202,
+    "recommended_order_value": 28470.6,
+    "excess_inventory_value": 369.83261419390027,
+    "recommended_order_units": 11524,
+    "avg_days_of_supply": 11.234059674807144,
+    "abc_inventory_value": {
+      "A": 15029.199999999999,
+      "B": 4342.6,
+      "C": 1952.8
+    },
+    "action_counts": {
+      "Healthy": 202,
+      "Order now": 117,
+      "Overstock": 41
+    }
+  },
+  "headline": {
+    "revenue": 1967972.56,
+    "gross_margin_pct": 0.5405964400235336,
+    "transactions": 90000,
+    "avg_basket_value": 21.86636177777778,
+    "top_rule": "Toothbrush 2pk \u2192 Toothpaste 100ml",
+    "top_lift": 8.899766393477371,
+    "forecast_wape": 0.3280556861561293,
+    "forecast_improvement_vs_naive": 0.28774780784233756,
+    "inventory_cost_saving_pct": 0.5424031875969827,
+    "fill_rate_gain_pp": 3.831551425427915,
+    "recommended_order_value": 28470.6
+  }
+}

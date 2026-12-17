@@ -1,0 +1,9 @@
+store_id,store_name,region,store_type,size_factor,price_factor
+S01,Downtown Flagship,Northeast,Urban,1.35,1.05
+S02,Riverside Plaza,Midwest,Suburban,1.1,0.99
+S03,Sunset Boulevard,West,Urban,1.2,1.07
+S04,Oakwood Center,South,Suburban,0.95,0.97
+S05,Northgate Mall,Northeast,Mall,1.05,1.03
+S06,Lakeview Market,Midwest,Suburban,0.9,0.98
+S07,Harbor Point,West,Urban,1.15,1.06
+S08,Greenfield Commons,South,Suburban,0.85,0.96
